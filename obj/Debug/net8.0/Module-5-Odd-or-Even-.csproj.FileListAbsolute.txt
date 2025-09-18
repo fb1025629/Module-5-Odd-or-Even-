@@ -1,0 +1,14 @@
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\bin\Debug\net8.0\Module-5-Odd-or-Even-.exe
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\bin\Debug\net8.0\Module-5-Odd-or-Even-.deps.json
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\bin\Debug\net8.0\Module-5-Odd-or-Even-.runtimeconfig.json
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\bin\Debug\net8.0\Module-5-Odd-or-Even-.dll
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\bin\Debug\net8.0\Module-5-Odd-or-Even-.pdb
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.AssemblyInfoInputs.cache
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.AssemblyInfo.cs
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.csproj.CoreCompileInputs.cache
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.dll
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\refint\Module-5-Odd-or-Even-.dll
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.pdb
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\Module-5-Odd-or-Even-.genruntimeconfig.cache
+C:\Users\finnb\OneDrive\Documents\GitHub\Module-5-Odd-or-Even-\obj\Debug\net8.0\ref\Module-5-Odd-or-Even-.dll
